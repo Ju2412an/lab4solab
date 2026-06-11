@@ -1,0 +1,49 @@
+# ─────────────────────────────────────────────────────────────
+# .gitignore — Práctica 4: API de Hilos (Pthreads)
+# Universidad de Antioquia — Sistemas Operativos y Laboratorios
+# ─────────────────────────────────────────────────────────────
+
+# --- Binarios compilados (los regenera `make all`) ---
+pi_s
+pi_p
+fibonacci
+fib_serial
+
+# --- Artefactos de compilación de C ---
+*.o
+*.obj
+*.a
+*.so
+*.out
+*.exe
+
+# --- Salidas temporales de las pruebas / benchmark ---
+*.tmp
+*.log
+out.txt
+out2.txt
+
+# --- Jupyter Notebook ---
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+
+# --- Python (por si se usa un venv para el análisis) ---
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# --- Comprimidos generados (no se versionan; se regeneran) ---
+*.zip
+
+# --- Documentos ofimáticos temporales ---
+~$*.docx
+~$*.xlsx
+*.tmp.docx
+
+# --- Basura del sistema operativo ---
+.DS_Store
+Thumbs.db
+desktop.ini
+*~
+.*.swp
